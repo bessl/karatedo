@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141414">
+  <title>Karatedo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="burger" id="burger" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <h1 id="title">Karatedo</h1>
+  </header>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="drawer" id="drawer">
+    <div class="drawer-head">
+      <div class="kanji">空手道</div>
+      <div class="sub">Karatedo</div>
+    </div>
+    <nav>
+      <a href="#start" data-view="start"><span class="ico">道</span>Start</a>
+      <a href="#zahlen" data-view="zahlen"><span class="ico">一</span>Zahlen 1–10</a>
+      <a href="#vokabeln" data-view="vokabeln"><span class="ico">語</span>Vokabeln</a>
+      <div class="nav-group">Katas</div>
+      <a href="#kata1" data-view="kata1"><span class="ico">型</span>Taikyoku Shodan</a>
+    </nav>
+  </aside>
+
+  <main>
+    <section class="view" id="view-start" data-title="Karatedo">
+      <div class="hero">
+        <div class="sun">空手</div>
+        <h2>空手道</h2>
+        <p>Der Weg der leeren Hand</p>
+        <div class="btns">
+          <a class="btn btn-outline" href="#zahlen">Zahlen lernen</a>
+          <a class="btn btn-outline" href="#vokabeln">Vokabeln</a>
+          <a class="btn btn-outline" href="#katas">Katas</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-zahlen" data-title="Zahlen 1–10">
+      <h2 class="section-title">Zahlen 1–10</h2>
+      <p class="section-sub">Japanisch zählen, wie im Dojo</p>
+      <div class="cards" id="zahlen"></div>
+    </section>
+
+    <section class="view" id="view-vokabeln" data-title="Vokabeln">
+      <h2 class="section-title">Vokabeln</h2>
+      <div id="vokabeln"></div>
+    </section>
+
+    <section class="view" id="view-katas" data-title="Katas">
+      <h2 class="section-title">Katas</h2>
+      <p class="section-sub">Formen zum Üben</p>
+      <a class="kata-link" href="#kata1">
+        <span class="kl-kanji">太極初段</span>
+        <span class="kl-text"><strong>Taikyoku Shodan</strong><small>Kata 1 · 20 Bewegungen</small></span>
+        <span class="kl-arrow">›</span>
+      </a>
+    </section>
+
+    <section class="view" id="view-kata1" data-title="Taikyoku Shodan">
+      <h2 class="section-title">Taikyoku Shodan</h2>
+      <p class="section-sub">Kata 1 · 太極初段 · 20 Bewegungen</p>
+
+      <div class="kata-card">
+        <svg id="embusen" viewBox="0 0 300 330" role="img" aria-label="Schrittdiagramm"></svg>
+
+        <div class="kata-detail" id="kata-detail"></div>
+
+        <div class="kata-controls">
+          <button id="kata-prev" class="ctrl" aria-label="Zurück">‹</button>
+          <button id="kata-play" class="ctrl ctrl-play" aria-label="Abspielen"></button>
+          <button id="kata-next" class="ctrl" aria-label="Weiter">›</button>
+        </div>
+      </div>
+
+      <div class="legend">
+        <span><span class="sym sym-kurz"></span> gleich weiter</span>
+        <span><span class="sym sym-stark"></span> starker Kime, 1 s</span>
+        <span><span class="sym-pause">×</span> 2 s Pause</span>
+        <span><span class="sym-kiai">Kiai</span></span>
+      </div>
+
+      <ol class="kata-liste" id="kata-liste"></ol>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script src="kata.js"></script>
+</body>
+</html>
