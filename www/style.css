@@ -511,4 +511,4 @@ main {
   color: var(--paper);
 }
 
-#vokabeln { margin-top: 20px; }
+#vokabeln, #zahlen { margin-top: 20px; }

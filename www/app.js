@@ -12,14 +12,13 @@ const zahlen = [
   { nr: 10, jp: "十", laut: "Dschu",     romaji: "jū" }
 ];
 
-document.getElementById("zahlen").innerHTML = zahlen.map(z => `
-  <div class="card">
-    <div class="nr">${z.nr}</div>
-    <div class="jp">${z.jp}</div>
-    <div class="laut">${z.laut}</div>
-    <div class="romaji">${z.romaji}</div>
-  </div>
-`).join("");
+document.getElementById("zahlen").innerHTML = `
+  <ul class="vocab">
+    ${zahlen.map(z => `
+      <li><span class="v-jp">${z.nr}</span><span class="v-de">${z.laut}</span></li>
+    `).join("")}
+  </ul>
+`;
 
 const vokabeln = [
   { gruppe: "Training", woerter: [
