@@ -24,10 +24,12 @@
     </div>
     <nav>
       <a href="#start" data-view="start"><span class="ico">道</span>Start</a>
-      <a href="#zahlen" data-view="zahlen"><span class="ico">一</span>Zahlen 1–10</a>
-      <a href="#vokabeln" data-view="vokabeln"><span class="ico">語</span>Vokabeln</a>
       <div class="nav-group">Katas</div>
       <a href="#kata1" data-view="kata1"><span class="ico">型</span>Taikyoku Shodan</a>
+      <div class="nav-group nav-sep"></div>
+      <a href="#vokabeln" data-view="vokabeln"><span class="ico">語</span>Vokabeln</a>
+      <a href="#zahlen" data-view="zahlen"><span class="ico">一</span>Zahlen 1–10</a>
+      <a href="#guertel" data-view="guertel"><span class="ico">帯</span>Gürtel binden</a>
     </nav>
   </aside>
 
@@ -38,9 +40,10 @@
         <h2>空手道</h2>
         <p>Der Weg der leeren Hand</p>
         <div class="btns">
-          <a class="btn btn-outline" href="#zahlen">Zahlen lernen</a>
-          <a class="btn btn-outline" href="#vokabeln">Vokabeln</a>
           <a class="btn btn-outline" href="#katas">Katas</a>
+          <a class="btn btn-outline" href="#vokabeln">Vokabeln</a>
+          <a class="btn btn-outline" href="#zahlen">Zahlen lernen</a>
+          <a class="btn btn-outline" href="#guertel">Gürtel binden</a>
         </div>
       </div>
     </section>
@@ -53,6 +56,15 @@
     <section class="view" id="view-vokabeln" data-title="Vokabeln">
       <h2 class="section-title">Vokabeln</h2>
       <div id="vokabeln"></div>
+    </section>
+
+    <section class="view" id="view-guertel" data-title="Gürtel binden">
+      <h2 class="section-title">Gürtel binden</h2>
+      <div class="g-farbwahl">
+        <span>Gürtelfarbe</span>
+        <div id="guertel-farben"></div>
+      </div>
+      <ol class="g-liste" id="guertel-schritte"></ol>
     </section>
 
     <section class="view" id="view-katas" data-title="Katas">
@@ -94,5 +106,15 @@
 
   <script src="app.js"></script>
   <script src="kata.js"></script>
+  <script src="guertel.js"></script>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <marker id="g-pfeilspitze" viewBox="0 0 10 10" refX="5" refY="5"
+              markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#c8102e" />
+      </marker>
+    </defs>
+  </svg>
 </body>
 </html>

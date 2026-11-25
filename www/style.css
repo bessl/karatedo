@@ -512,3 +512,78 @@ main {
 }
 
 #vokabeln, #zahlen { margin-top: 20px; }
+
+/* ---------- Gürtel binden ---------- */
+#view-guertel { --belt: #f7f5ef; }
+
+.g-farbwahl {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 20px 0 16px;
+  font-size: .85rem;
+  color: var(--muted);
+}
+#guertel-farben { display: flex; gap: 8px; }
+.g-farbe {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid rgba(0,0,0,.15);
+  background: var(--c);
+  padding: 0;
+  cursor: pointer;
+}
+.g-farbe.active { outline: 2px solid var(--red); outline-offset: 2px; }
+
+.g-liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.g-schritt {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 12px;
+  box-shadow: 0 1px 2px rgba(0,0,0,.05), 0 6px 18px rgba(60,40,10,.06);
+}
+.g-bild {
+  flex: 0 0 120px;
+  width: 120px;
+  height: 120px;
+  background: var(--paper);
+  border-radius: 14px;
+}
+.g-text { display: flex; flex-direction: column; gap: 2px; }
+.g-nr {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--red);
+  color: #fff;
+  font-weight: 700;
+  font-size: .85rem;
+  display: grid;
+  place-items: center;
+  margin-bottom: 4px;
+}
+.g-text strong { font-size: 1.05rem; }
+.g-text small  { color: var(--muted); font-size: .85rem; line-height: 1.35; }
+
+.g-gi    { fill: #fff; stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+.g-linie { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; }
+.g-band-rand { fill: none; stroke: var(--ink); stroke-width: 15; stroke-linecap: round; stroke-linejoin: round; }
+.g-band      { fill: none; stroke: var(--belt); stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
+.g-band-rect { fill: var(--belt); stroke: var(--ink); stroke-width: 2; }
+.g-pfeil { fill: none; stroke: var(--red); stroke-width: 3; stroke-linecap: round; }
+.g-punkt { fill: var(--red); }
+.g-label { font-size: 13px; font-weight: 700; fill: var(--red); }
+.g-mitte { text-anchor: middle; font-size: 12px; }
+
+.nav-group.nav-sep { margin-top: 12px; margin-bottom: 0; padding-top: 0; }
