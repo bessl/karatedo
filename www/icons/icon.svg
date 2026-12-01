@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#141414"/>
+  <circle cx="256" cy="256" r="178" fill="#c8102e"/>
+  <g stroke-linejoin="round">
+    <!-- Jacke -->
+    <path d="M214 128 L160 146 L112 246 L150 266 L176 222 L176 392 L336 392 L336 222 L362 266 L400 246 L352 146 L298 128 Z"
+          fill="#f6f1e7" stroke="#d8cfbd" stroke-width="4"/>
+    <!-- Halsausschnitt -->
+    <path d="M214 128 L256 204 L298 128 Z" fill="#141414"/>
+    <!-- Revers: rechte Seite unten, linke darüber -->
+    <path d="M298 128 L256 204" stroke="#d8cfbd" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M214 128 L300 290" stroke="#d8cfbd" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <!-- Ärmelfalten -->
+    <path d="M176 222 L176 180" stroke="#d8cfbd" stroke-width="4"/>
+    <path d="M336 222 L336 180" stroke="#d8cfbd" stroke-width="4"/>
+    <!-- Gürtel -->
+    <rect x="174" y="292" width="164" height="26" fill="#141414"/>
+    <path d="M250 312 L222 372 L240 378 L262 318 Z" fill="#141414"/>
+    <path d="M262 312 L292 370 L274 378 L250 318 Z" fill="#141414"/>
+    <rect x="242" y="286" width="28" height="38" rx="4" fill="#141414" stroke="#3a3a3a" stroke-width="2"/>
+  </g>
+</svg>
